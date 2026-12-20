@@ -1,0 +1,57 @@
+/* ===== 全站品牌色：青蓝 + 紫 的科技配色 ===== */
+:root {
+  --vp-c-brand-1: #0891b2;
+  --vp-c-brand-2: #0e7490;
+  --vp-c-brand-3: #06b6d4;
+  --vp-c-brand-soft: rgba(6, 182, 212, 0.14);
+}
+.dark {
+  --vp-c-brand-1: #22d3ee;
+  --vp-c-brand-2: #06b6d4;
+  --vp-c-brand-3: #0891b2;
+  --vp-c-brand-soft: rgba(34, 211, 238, 0.16);
+}
+
+/* ===== 首页（pageClass: tech-home）：无论明暗模式都使用深色科技风 ===== */
+.tech-home {
+  --vp-c-bg: #04060f;
+  --vp-c-bg-alt: #070b18;
+  --vp-c-bg-elv: #0b1022;
+  --vp-c-text-1: #e6f1ff;
+  --vp-c-text-2: rgba(230, 241, 255, 0.72);
+  --vp-c-text-3: rgba(230, 241, 255, 0.45);
+  --vp-c-divider: rgba(34, 211, 238, 0.12);
+  --vp-c-gutter: rgba(34, 211, 238, 0.12);
+  --vp-c-default-soft: rgba(255, 255, 255, 0.06);
+  --vp-c-brand-1: #22d3ee;
+  --vp-c-brand-2: #06b6d4;
+  --vp-nav-bg-color: rgba(4, 6, 15, 0.55);
+  --vp-nav-screen-bg-color: #04060f;
+  background: #04060f;
+}
+.tech-home .VPHome {
+  margin-bottom: 0 !important;
+}
+.tech-home .VPNavBar:not(.top) {
+  background: var(--vp-nav-bg-color);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid rgba(34, 211, 238, 0.14);
+}
+.tech-home .VPNavBar:not(.top) .content-body {
+  background: transparent !important;
+}
+.tech-home .VPNavBar .divider-line {
+  display: none;
+}
+.tech-home .VPNavBar:not(.top) .divider-line {
+  background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.4), transparent);
+}
+.tech-home .VPNavBar .title {
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  letter-spacing: 0.02em;
+}
+.tech-home .DocSearch-Button {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(34, 211, 238, 0.18);
+}
