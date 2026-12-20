@@ -7,7 +7,7 @@ const vitePressOptions = {
   lang: 'zh-CN',
   // 如果后续部署到非根路径的 GitHub 仓库（如 username.github.io/my-notes/），
   // 请取消下面这行的注释并改为你的仓库名：
-  // base: '/my-notes/',
+  base: '/note/',
   themeConfig: {
     // 顶部导航栏
     nav: [
