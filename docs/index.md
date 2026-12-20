@@ -1,5 +1,4 @@
 ---
-​---
 layout: home
 
 hero:
@@ -9,10 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 开始阅读笔记
-      link: /学习笔记/计算机网络
-    - theme: alt
-      text: 关于我
-      link: /随笔/2026年规划
+      link: /学习笔记/python/变量对象引用与赋值
 
 features:
   - title: 结构化归档
@@ -21,6 +17,4 @@ features:
     details: 支持本地全文搜索与暗黑模式切换。
   - title: 随时访问
     details: 自动同步至公开网址，电脑和手机打开链接即可阅读。
-​---
 ---
-
