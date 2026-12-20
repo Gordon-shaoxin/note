@@ -82,7 +82,7 @@ const termCursorLine = ref(0)
 const shownTotal = ref(0)
 const shownCats = ref(0)
 const shownDays = ref(0)
-const daysSince = Math.max(1, Math.floor((Date.now() - new Date('2025-09-01').getTime()) / 864e5))
+const daysSince = Math.max(1, Math.floor((Date.now() - new Date('2026-09-01').getTime()) / 864e5))
 
 /* ---------------- 交互 ---------------- */
 const openSearch = () => {
